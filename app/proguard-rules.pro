@@ -1,0 +1,2 @@
+-keep class com.manjurul.tasktracker.** { *; }
+-keep class androidx.room.** { *; }
